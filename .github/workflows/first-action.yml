@@ -1,0 +1,10 @@
+name: First Workflow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: windows-latest
+    steps:
+      - name: Print Greetigs
+        run: echo "Hello World"
+      - name: Print Bye
+        run: echo "Byeeee!!"
